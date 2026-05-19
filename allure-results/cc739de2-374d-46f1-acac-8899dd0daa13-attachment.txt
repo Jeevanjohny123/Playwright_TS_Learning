@@ -1,0 +1,2 @@
+The type is prompt
+Enter something

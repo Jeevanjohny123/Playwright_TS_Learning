@@ -1,0 +1,291 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: draganddrop.spec.ts >> Drag and drop
+- Location: tests\draganddrop.spec.ts:3:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.dragTo: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('//img[@alt="The peaks of High Tatras"]')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e7]:
+        - generic:
+          - generic:
+            - generic:
+              - button [ref=e8] [cursor=pointer]
+              - textbox "Search..." [ref=e9]
+          - link "pinterest" [ref=e10] [cursor=pointer]:
+            - /url: https://in.pinterest.com/globalsqa/
+          - link "twitter" [ref=e11] [cursor=pointer]:
+            - /url: https://twitter.com/Global_SQA
+          - link "linkedin" [ref=e12] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/globalsqa
+          - link "google" [ref=e13] [cursor=pointer]:
+            - /url: https://plus.google.com/103761557396023531439/posts
+          - link "facebook" [ref=e14] [cursor=pointer]:
+            - /url: https://facebook.com/globalsqa
+          - generic [ref=e16]: contact@globalsqa.com
+      - generic [ref=e19]:
+        - link "GlobalSQA" [ref=e22] [cursor=pointer]:
+          - /url: https://www.globalsqa.com/
+          - img "GlobalSQA" [ref=e23]
+        - generic [ref=e24]:
+          - list:
+            - listitem [ref=e25]:
+              - link "About" [ref=e26] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/about/
+            - listitem [ref=e27]:
+              - link "CheatSheets" [ref=e28] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/cheatsheets/
+            - listitem [ref=e29]:
+              - link "Free Ebooks" [ref=e30] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/free-ebooks/
+                - text: Free Ebooks
+            - listitem [ref=e32]:
+              - link "Tester’s Hub" [ref=e33] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/testers-hub/
+                - text: Tester’s Hub
+              - text:  
+            - listitem [ref=e35]:
+              - link "Contact Us" [ref=e36] [cursor=pointer]:
+                - /url: https://www.globalsqa.com/contact-us/
+      - text:    
+    - generic [ref=e37]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - link "Home" [ref=e43] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/
+            - generic [ref=e44]: Home
+          - link "Demo Testing Site" [ref=e45] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/demo-site/
+            - generic [ref=e46]: Demo Testing Site
+          - link "Drag And Drop" [ref=e47] [cursor=pointer]:
+            - /url: https://www.globalsqa.com/demo-site/draganddrop/
+            - generic [ref=e48]: Drag And Drop
+        - heading "Drag And Drop" [level=1] [ref=e50]
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - heading "Interaction" [level=4] [ref=e56]
+            - list [ref=e58]:
+              - listitem [ref=e59]:
+                - link "Sortable" [ref=e60] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/sorting/
+                  - generic [ref=e61]: Sortable
+              - listitem [ref=e62]:
+                - link "Drag And Drop" [ref=e63] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/draganddrop/
+                  - generic [ref=e64]: Drag And Drop
+              - listitem [ref=e65]:
+                - link "Select Elements" [ref=e66] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/select-elements/
+                  - generic [ref=e67]: Select Elements
+              - listitem [ref=e68]:
+                - link "Draggable Boxes" [ref=e69] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/draggableboxes/
+                  - generic [ref=e70]: Draggable Boxes
+              - listitem [ref=e71]:
+                - link "DropDown Menu" [ref=e72] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/select-dropdown-menu/
+                  - generic [ref=e73]: DropDown Menu
+          - generic [ref=e74]:
+            - heading "Widgets" [level=4] [ref=e75]
+            - list [ref=e77]:
+              - listitem [ref=e78]:
+                - link "Tooltip" [ref=e79] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/tooltip/
+                  - generic [ref=e80]: Tooltip
+              - listitem [ref=e81]:
+                - link "Sliders" [ref=e82] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/sliders/
+                  - generic [ref=e83]: Sliders
+              - listitem [ref=e84]:
+                - link "Spinner" [ref=e85] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/spinner/
+                  - generic [ref=e86]: Spinner
+              - listitem [ref=e87]:
+                - link "DatePicker" [ref=e88] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/datepicker/
+                  - generic [ref=e89]: DatePicker
+              - listitem [ref=e90]:
+                - link "Progress Bar" [ref=e91] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/progress-bar/
+                  - generic [ref=e92]: Progress Bar
+              - listitem [ref=e93]:
+                - link "Dialog Boxes" [ref=e94] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/dialog-boxes/
+                  - generic [ref=e95]: Dialog Boxes
+              - listitem [ref=e96]:
+                - link "Auto Complete" [ref=e97] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/auto-complete/
+                  - generic [ref=e98]: Auto Complete
+              - listitem [ref=e99]:
+                - link "Accordion And Tabs" [ref=e100] [cursor=pointer]:
+                  - /url: https://www.globalsqa.com/demo-site/accordion-and-tabs/
+                  - generic [ref=e101]: Accordion And Tabs
+          - iframe [ref=e103]:
+            
+          - generic [ref=e106]:
+            - heading "These are topics related to the article that might interest you" [level=2] [ref=e108]: Discover more
+            - link "Programming" [ref=e109] [cursor=pointer]:
+              - generic "Programming" [ref=e110]
+              - img [ref=e112]
+            - link "Software" [ref=e114] [cursor=pointer]:
+              - generic "Software" [ref=e115]
+              - img [ref=e117]
+            - link "Development Tools" [ref=e119] [cursor=pointer]:
+              - generic "Development Tools" [ref=e120]
+              - img [ref=e122]
+            - link "Software Development" [ref=e124] [cursor=pointer]:
+              - generic "Software Development" [ref=e125]
+              - img [ref=e127]
+            - link "data analysis" [ref=e129] [cursor=pointer]:
+              - generic "data analysis" [ref=e130]
+              - img [ref=e132]
+            - link "Data Management" [ref=e134] [cursor=pointer]:
+              - generic "Data Management" [ref=e135]
+              - img [ref=e137]
+            - link "software" [ref=e139] [cursor=pointer]:
+              - generic "software" [ref=e140]
+              - img [ref=e142]
+            - link "Machine Learning & Artificial Intelligence" [ref=e144] [cursor=pointer]:
+              - generic "Machine Learning & Artificial Intelligence" [ref=e145]
+              - img [ref=e147]
+          - iframe [ref=e150]:
+            
+        - generic [ref=e152]:
+          - list [ref=e153]:
+            - tab "Photo Manager" [ref=e154] [cursor=pointer]
+            - tab "Accepted Elements" [ref=e155] [cursor=pointer]
+            - tab "Propagation" [ref=e156] [cursor=pointer]
+          - paragraph [ref=e159]:
+            - iframe [ref=e160]:
+              - generic [active] [ref=f1e1]:
+                - generic [ref=f1e2]:
+                  - list [ref=f1e3]:
+                    - listitem [ref=f1e4]:
+                      - heading "High Tatras" [level=5] [ref=f1e5]
+                      - img "The peaks of High Tatras" [ref=f1e6]
+                      - link "View larger" [ref=f1e7] [cursor=pointer]:
+                        - /url: images/high_tatras.jpg
+                      - link "Delete image" [ref=f1e8] [cursor=pointer]:
+                        - /url: link/to/trash/script/when/we/have/js/off
+                    - listitem [ref=f1e9]:
+                      - heading "High Tatras 2" [level=5] [ref=f1e10]
+                      - img "The chalet at the Green mountain lake" [ref=f1e11]
+                      - link "View larger" [ref=f1e12] [cursor=pointer]:
+                        - /url: images/high_tatras2.jpg
+                      - link "Delete image" [ref=f1e13] [cursor=pointer]:
+                        - /url: link/to/trash/script/when/we/have/js/off
+                    - listitem [ref=f1e14]:
+                      - heading "High Tatras 3" [level=5] [ref=f1e15]
+                      - img "Planning the ascent" [ref=f1e16]
+                      - link "View larger" [ref=f1e17] [cursor=pointer]:
+                        - /url: images/high_tatras3.jpg
+                      - link "Delete image" [ref=f1e18] [cursor=pointer]:
+                        - /url: link/to/trash/script/when/we/have/js/off
+                    - listitem [ref=f1e19]:
+                      - heading "High Tatras 4" [level=5] [ref=f1e20]
+                      - img "On top of Kozi kopka" [ref=f1e21]
+                      - link "View larger" [ref=f1e22] [cursor=pointer]:
+                        - /url: images/high_tatras4.jpg
+                      - link "Delete image" [ref=f1e23] [cursor=pointer]:
+                        - /url: link/to/trash/script/when/we/have/js/off
+                  - heading "Trash Trash" [level=4] [ref=f1e25]:
+                    - generic [ref=f1e26]: Trash
+                    - text: Trash
+                - generic [ref=f1e27]:
+                  - paragraph [ref=f1e28]: You can delete an image either by dragging it to the Trash or by clicking the trash icon.
+                  - paragraph [ref=f1e29]: You can "recycle" an image by dragging it back to the gallery or by clicking the recycle icon.
+                  - paragraph [ref=f1e30]: You can view larger image by clicking the zoom icon. Selenium Practice dialog widget is used for the modal window.
+            - insertion [ref=e161]
+    - generic:
+      - insertion:
+        - iframe [ref=e163]:
+          
+    - generic [ref=e164]:
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - heading "Footer Widget Area 1" [level=3] [ref=e168]
+          - paragraph [ref=e169]:
+            - link "Assign a widget to this area now." [ref=e170] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/wp-admin/widgets.php
+        - generic [ref=e171]:
+          - heading "Footer Widget Area 2" [level=3] [ref=e172]
+          - paragraph [ref=e173]:
+            - link "Assign a widget to this area now." [ref=e174] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/wp-admin/widgets.php
+        - generic [ref=e175]:
+          - heading "Footer Widget Area 3" [level=3] [ref=e176]
+          - paragraph [ref=e177]:
+            - link "Assign a widget to this area now." [ref=e178] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/wp-admin/widgets.php
+        - generic [ref=e179]:
+          - heading "Footer Widget Area 4" [level=3] [ref=e180]
+          - paragraph [ref=e181]:
+            - link "Assign a widget to this area now." [ref=e182] [cursor=pointer]:
+              - /url: https://www.globalsqa.com/wp-admin/widgets.php
+      - generic [ref=e187]:
+        - link "pinterest" [ref=e188] [cursor=pointer]:
+          - /url: https://in.pinterest.com/globalsqa/
+        - link "twitter" [ref=e189] [cursor=pointer]:
+          - /url: https://twitter.com/Global_SQA
+        - link "linkedin" [ref=e190] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/globalsqa
+        - link "google" [ref=e191] [cursor=pointer]:
+          - /url: https://plus.google.com/103761557396023531439/posts
+        - link "facebook" [ref=e192] [cursor=pointer]:
+          - /url: https://facebook.com/globalsqa
+        - generic [ref=e193]:
+          - text: "Website Designed & Developed by :"
+          - link "GlobalSQA" [ref=e194] [cursor=pointer]:
+            - /url: https://www.globalsqa.com
+  - insertion [ref=e197]:
+    - iframe [ref=e200]:
+      - iframe [ref=f14e1]:
+        - generic [ref=f15e2]:
+          - link "Advertisement" [ref=f15e4] [cursor=pointer]:
+            - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjstR6eENoueMX13s92lR5KB-NaSvo6GKIuyI-tIj779Ji7eeY2WNWDWi_n7kryNurFlasfkf4krTVGIjhXFrP3Fp_giEGLdqHXNa5mUOfiCP01TUmjX_X3RySkvOZzVupRVA4eoa2yxzaRHn2S88LHYKKkGJv-1Lfs-02er0mEiDQQzAfthQWOKzJrhLhEKjcbfBDDwsjaHMLADHS20IwPpxqcetxGaLpyGaUN9jBtVJ8Nd78RnCi-KXYEb_hqDK0oOkPQp9xsdfoBOqxN7T2rf4HUB0py4qwJyXypsfZacXxMGkLRuLFpgxDoFrovelZoLM5ageZhC_eygzJfqAvmE89ihE3EjTqe2MZbqCwcawYrQKvnJyFid6dKZpVT7ERzDRj3TJDdk83od753lC8pWhi-nPKzqtLRBRxGHbheyWyLOlhe7rvSd16yd4p79ITJWn0s253MMGQ0YyJ-fopn0rIssdlmWAqKdmDhFOnyQiB6b9yUstlluuJroWXir-JoSR1ZxF8jRmoh_Eo-WVxSZF_G9QWAY_mAJ3Eyt7-yfTlifQJ26bZIXEd70wU3HZNocb5rfJDOhZnH5FADzO1TVgbGq_LKGagxEKVxvHYQC-rNk8sLlFgxQhYiplEl2Y5Hw8Z-Ei-6s7cz5axDey_nRn5Tb1v4qNDGQERq3w1WWEgqAkekni2u6PsaheFIkx5wSzi0CQOSP7mMrqgFhDiPFAaRO0lJ_DjHf1T--EkXMxvHrDuSDnDpeP-AjxZ4JtQzBmQtXvOAfk-TV9WRUTC9hrbCTiAUtHQvfKVgCZCpClb1qwIuoV_E8VnV15Y63wbZz7Ug5qFNtMbFAw_K3QtC6Y96kyqhHCdH421nSUu3jo1AXX7BPb7tprUZYxamJyKq8IjMNQJKTfRIiG4dlLYfinPqfsBFlpREp387JDS97f9pzqXqNxDlI6Sch8IfAwOz1-yTUmApW63ygQgoUjZTs8Les4E5CbBsA-qRKJZT6R22jk90pFiq0AW2w2Z9mky5rWCIqvYCvEEB5aWscSENjtr6Phmx8_vY2HFdW4N2OqcMHb2BVEpIv2fXu9Z0fYnPetC8QaD23VHnQQzH3MLmr8KlLhFEH-JKAcy2Pm1WsTQwqePMaXxQrvGFwfegmRWuEe-PaF8fVZ2Ig75HVJ1etBIXn66haIvaJ9PN6UL5_VL9LXNg0DE79BV8ARGNqXZmBzjg8JaGokqnIu2iIVwI6KqeMA4_XrWhhpHFeIDnWt9XmUvvvYt4Q3QHnmsEvMUaktLsKH-JSx9jd3yUes7vJdH4Y1rh6LVw7kYxak442A_XV0zNzedYwNosVMf5wZddBI_7hljnYbc5c5ZHqlId6QGJ4FnXqtRIO5QJxCKYvwrVctYmVz7yjhts7iyBhBNi8Gn1qX0mmvD1Sax-Dl725dh3JNX-O-wEvo_Q6dqJlf0Sdsi-4RqY9_GmnrCNtplX7fr7fOWDMeFNHWZjhnSDxUJXM7I0FY3bRYgaY5Iqj9u4qi2OHexQ1vFX8wvs7TsXZEj8ST_WxE2uszWXQN3EK8zbQLki1NZ6gB9PeSgz_jfGZhm34IynvQ9g6FyqHLNsCU-n5SZLgMveIRHUeEFGNwPRQIsJiXTHWIDZREMZxqMKnDiRi2XLdy5-L_oLVTheY09Mrh0VQaHRN9Yw&sai=AMfl-YQ7y2-8IyWrUKcVxWpsveZRwiMqCowgu2jazpTlm6yhA2iDaYOiyT50ZS2bVWrEF90RsWK1VRNtCmMM8FAh1Oy0SkewjlVf1WHr16ehvU9iE3G0U2buo09mT0SXluj99qZkiPevh522In8U5egfJyiNdr7yHF2jZdtwUiKI3F-kTKZx6OSRh6Cd59sJ9NFYHD0tn2p6SfDvrOXx9927TiqVgh7d0JfSC_-T2CQwv7A0lb1hx-Tx1jlXGKgKRIgSGiOcPhSQj_XfGUD-z1_OAtyE53W5rsDcU-_D34Zz_JpSE2P6YEb_KYK8BAX8-f29FbtQ_eAr-UWWDp-dQ9B-qJQ8hOZYAowcw72dEe3sA-R6W0FohTdDhT0CknF1Jb38jcNliy_h5oJH0Vylt5k_kMlRSnpLr4P8iH_UghjfgchAlNLITDLosu90IMDuI4CubpH13oYdxugEKXlPLZmPlZPXWOm2nt6xJkqImU1UB59FvapD-Nzpq88QrYH1c6UtuBhkt_iob2Mh1ptcZuTQdnHULGipTs6AOrjiOsCxsS0nVVkaBIEtEC8hTnDPHv8QgJAztQzAqV3_Zst8EjGMNHnakg0PJaziUswGM9o-9_FLtzn7FwcealMwO8NmLyhXIC_oFzLZaQvWwmsaho-hN5wjqu-65gv5j07Ryjv3I3DYtKm8hLXcVqN5DyREeyeKhY2sUtVHkcF9Rj23tCETUpZswNEt6HkpdYsBnv2gK89dzF_h3soxJRvUAT3dV2OzEEf4xzJkIWORTLUDuKPoSDI8V4o15Kk0NVg2DXIepej-1IE5CYrdwhj3CB7Zv3n537EXoKsjDPC9o2xwSMPIKFd6-mkJb0AB4HYbrxbNhkL3mLBHlmvBcEJh250uBMfJIq3DVL0N&sig=Cg0ArKJSzDOZJblZoj-4&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9vbmVsaW5rLm1l&urlfix=1&adurl=https://jiohotstar.onelink.me/MB9R/b6nvh626%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23761652533
+            - img "Advertisement" [ref=f15e5]
+          - generic [ref=f15e6]:
+            - generic:
+              - img [ref=f15e10] [cursor=pointer]
+              - button [ref=f15e12] [cursor=pointer]:
+                - img [ref=f15e13]
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect, Page } from '@playwright/test';
+  2  | 
+  3  | test('Drag and drop', async({page})=>{
+  4  |     await page.goto('https://www.globalsqa.com/demo-site/draganddrop/');
+  5  |     await page.waitForTimeout(3000);
+  6  |     const source=page.locator('//img[@alt="The peaks of High Tatras"]');
+  7  |     const target=page.locator('//div[@id="trash"]');
+> 8  |     await source.dragTo(target);
+     |                  ^ Error: locator.dragTo: Test timeout of 30000ms exceeded.
+  9  |     await page.waitForTimeout(3000);
+  10 | });
+```
